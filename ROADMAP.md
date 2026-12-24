@@ -43,12 +43,13 @@ A projekt részletes fejlesztési és tanulási ütemterve.
 
 ### 1.2. Alkalmazás elrendezése
 
-- [ ] Main container.
-- [ ] Sidebar.
-- [ ] Main content.
-- [ ] Header.
-- [ ] Player section.
-- [ ] Footer, ha szükséges.
+- [x] Main container (.app-container)
+- [x] Sidebar (.sidebar)
+- [x] Main content (.main)
+- [x] Header (.header)
+- [x] Content Area (.content-area)
+- [x] Player section (.player)
+- [ ] Footer, ha szükséges. (egyenlőre nem szükséges)
 
 ### 1.3. Navigáció
 
