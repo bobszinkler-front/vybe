@@ -18,12 +18,12 @@ A projekt részletes fejlesztési és tanulási ütemterve.
 - [x] Alapvető mappastruktúra létrehozasa.
 - [x] `index.html` létrehozása.
 - [x] `style.css` létrehozása.
-- [ ] `main.js` létrehozása.
-- [ ] README.md létrehozása.
-- [ ] ROADMAP.md létrehozása.
-- [ ] Git inicializálása.
-- [ ] GitHub repository létrehozása.
-- [ ] Első commit.
+- [x] `main.js` létrehozása.
+- [x] README.md létrehozása.
+- [x] ROADMAP.md létrehozása.
+- [x] Git inicializálása.
+- [x] GitHub repository létrehozása.
+- [x] Első commit.
 
 **Teljesítési feltétel:** A projekt lokálisan fut, a Git működik, és a GitHub repository tartalmazza az alapfájlokat.
 
