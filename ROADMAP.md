@@ -35,11 +35,11 @@ A projekt részletes fejlesztési és tanulási ütemterve.
 
 ### 1.1. Dokumentumstruktúra
 
-- [ ] HTML5 dokumentum létrehozása.
-- [ ] Metaadatok beállítása.
-- [ ] Viewport beállítása.
-- [ ] CSS és JavaScript összekapcsolása.
-- [ ] Favicon beállítása.
+- [x] HTML5 dokumentum létrehozása.
+- [x] Metaadatok beállítása.
+- [x] Viewport beállítása.
+- [x] CSS és JavaScript összekapcsolása.
+- [x] Favicon beállítása.
 
 ### 1.2. Alkalmazás elrendezése
 
