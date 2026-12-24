@@ -53,12 +53,14 @@ A projekt részletes fejlesztési és tanulási ütemterve.
 
 ### 1.3. Navigáció
 
-- [ ] Home navigáció.
-- [ ] Library navigáció.
-- [ ] Albums navigáció.
-- [ ] Artists navigáció.
-- [ ] Playlists navigáció.
-- [ ] Favorites navigáció.
+- [x] Home navigáció.
+- [x] Library navigáció.
+- [x] Albums navigáció.
+- [x] Artists navigáció.
+- [x] Playlists navigáció.
+- [x] Favorites navigáció.
+
+cél: A VYBE oldalsávjának navigációs rendszerét építjük fel HTML segítségével.
 
 ### 1.4. Tartalmi elemek
 
