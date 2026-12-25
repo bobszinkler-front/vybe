@@ -67,7 +67,7 @@ A projekt részletes fejlesztési és tanulási ütemterve.
 - [x] Albumkártyák. (Elkészítettük a VYBE kezdőlapján található Featured Albums szekció HTML-struktúráját.)
 - [x] Zeneszámok listája. (Elkészítettük a VYBE kezdőlapján található „Recently Played” szekciót.)
 - [x] Előadói információk. (Elkészítettük a Popular Artists szekciót, amelyben az előadók képpel és névvel jelennek meg.)
-- [ ] Lejátszási lista elemek.
+- [x] Lejátszási lista elemek. (Elkészítettük a Lejátszási lista szekciót, ahol a kedvenc listák képpel és névvel jelennek meg.)
 - [ ] Keresőmező.
 - [ ] Lejátszóvezérlő elemei.
 
