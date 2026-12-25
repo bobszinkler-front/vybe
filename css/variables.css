@@ -1,0 +1,28 @@
+/* Színek, betűméretek, térközök */
+
+/* COLORS */
+:root{
+  /* Primary */
+  --color-primary: #A855F7;
+  --color-primary-light: #C084FC;
+  --color-primary-dark: #9333EA;
+
+  /* Text */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A1A1B5;
+
+  /* Background */
+  --color-background: #0D111E;
+  --color-surface: #111322;
+  --color-surface-elevated: #192135;
+
+  /* Text */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A1A1B5;
+
+  /* Border */
+  --color-border: #343A50;
+
+  /* Gradient */
+  --gradient-primary: linear-gradient(110deg, #9333EA, #C084FC);
+}

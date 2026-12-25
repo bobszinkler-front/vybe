@@ -1,0 +1,95 @@
+/* Albumkártyák, zeneszámlista, előadók, playlistek */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+ border: 2px solid grey;
+}
+
+/* in MAIN */
+
+.header {
+  border: 1px solid red;
+  display: flex;
+}
+
+.content-area {
+  border: 1px solid green;
+  display: flex;
+  flex-direction: column;
+}
+
+/* FEATURED ALBUMS */
+
+.featured-albums {
+  border: 1px solid blue;
+  display: flex;
+  flex-direction: column;
+}
+
+.featured-albums__header {
+  border: 1px solid blue;
+  display: flex;
+  justify-content: space-between;
+}
+
+.featured-albums__grid {
+  display: flex;
+}
+
+/* RECENTLY PLAYED */
+
+.recently-played {
+  border: 1px solid blue;
+  display: flex;
+  flex-direction: column;
+}
+
+.recently-played__header {
+  border: 1px solid blue;
+  display: flex;
+  justify-content: space-between;
+}
+
+.track-list {
+  display: flex;
+}
+
+/* POPULAR ARTISTS */
+
+.popular-artists {
+  border: 1px solid blue;
+  display: flex;
+  flex-direction: column;
+}
+
+.popular-artists__header {
+  border: 1px solid blue;
+  display: flex;
+  justify-content: space-between;
+}
+
+.popular-artists__grid {
+  display: flex;
+}
+
+/* YOUR PLAYLISTS */
+
+.your-playlists {
+  border: 1px solid blue;
+  display: flex;
+  flex-direction: column;
+}
+
+.your-playlists__header {
+  border: 1px solid blue;
+  display: flex;
+  justify-content: space-between;
+}
+
+.your-playlists__grid {
+  display: flex;
+}
