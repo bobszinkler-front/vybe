@@ -69,15 +69,15 @@ A projekt részletes fejlesztési és tanulási ütemterve.
 - [x] Előadói információk. (Elkészítettük a Popular Artists szekciót, amelyben az előadók képpel és névvel jelennek meg.)
 - [x] Lejátszási lista elemek. (Elkészítettük a Lejátszási lista szekciót, ahol a kedvenc listák képpel és névvel jelennek meg.)
 - [ ] Keresőmező. (később ...)
-- [ ] Lejátszóvezérlő elemei.
+- [x] Lejátszóvezérlő elemei. (Elkészültek a player vezérlői)
 
 ### 1.5. Szemantika és hozzáférhetőség
 
-- [ ] Szemantikus HTML-elemek használata.
-- [ ] Gombok megfelelő használata.
-- [ ] Label elemek.
-- [ ] Alt attribútumok.
-- [ ] ARIA attribútumok szükség szerint.
+- [x] Szemantikus HTML-elemek használata.
+- [x] Gombok megfelelő használata.
+- [x] Label elemek.
+- [x] Alt attribútumok.
+- [x] ARIA attribútumok szükség szerint.
 
 **Teljesítési feltétel:** A teljes alkalmazás HTML-struktúrája elkészült, a funkciók még nem működnek.
 
