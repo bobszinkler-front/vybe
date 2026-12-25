@@ -64,8 +64,8 @@ A projekt részletes fejlesztési és tanulási ütemterve.
 
 ### 1.4. Tartalmi elemek
 
-- [ ] Albumkártyák.
-- [ ] Zeneszámok listája.
+- [x] Albumkártyák. (Elkészítettük a VYBE kezdőlapján található Featured Albums szekció HTML-struktúráját.)
+- [ ] Zeneszámok listája. (Elkészítettük a VYBE kezdőlapján található „Recently Played” szekciót.)
 - [ ] Előadói információk.
 - [ ] Lejátszási lista elemek.
 - [ ] Keresőmező.
