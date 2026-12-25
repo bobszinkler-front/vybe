@@ -60,7 +60,7 @@ A projekt részletes fejlesztési és tanulási ütemterve.
 - [x] Playlists navigáció.
 - [x] Favorites navigáció.
 
-cél: A VYBE oldalsávjának navigációs rendszerét építjük fel HTML segítségével.
+**Cél:** A VYBE oldalsávjának navigációs rendszerét építjük fel HTML segítségével.
 
 ### 1.4. Tartalmi elemek
 
