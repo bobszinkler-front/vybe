@@ -3,14 +3,18 @@
 .app-container {
 	display: flex;
 	flex-direction: column;
+	color: var(--color-text-primary);
 }
 
 .upside {
-	border: 2px solid green;
 	display: flex;
+	height: 88vh;
+	background-color: var(--color-background);
 }
 
 .downside {
-	border: 2px solid green;
 	display: flex;
+	width: 100vw;
+	height: 12vh;
+	background-color: var(--color-background);
 }

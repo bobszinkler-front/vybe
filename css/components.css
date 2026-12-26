@@ -5,44 +5,63 @@
 .sidebar {
   display: flex;
   flex-direction: column;
-  width: 15vw;
+  width: 18vw;
   height: auto;
+  border: 2px solid var(--color-border);
+  border-radius: 20px;
+  margin: 0.5rem;
 }
 
 .sidebar__logo img {
 		width: 100%;
 	}
 
-.main {
- border: 2px solid grey;
- display: flex;
- width: 85vw;
- height: auto;
+.sidebar__nav {
+  margin: 1rem;
 }
 
-/* -------- in MAIN -------- */
+.sidebar__list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.sidebar__item {
+  
+}
+
+/* -------- MAIN -------- */
+
+.main {
+ display: flex;
+ width: 82vw;
+ height: auto;
+ border: 2px solid var(--color-border);
+ border-radius: 20px;
+ margin: 0.5rem;
+}
 
 .header {
-  border: 1px solid red;
   display: flex;
 }
 
 .content-area {
-  border: 1px solid green;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
 }
 
 /* -------- FEATURED ALBUMS -------- */
 
 .featured-albums {
-  border: 1px solid blue;
+  border: 1px dotted yellow;
   display: flex;
   flex-direction: column;
 }
 
 .featured-albums__header {
-  border: 1px solid blue;
+  border: 1px dotted yellow;
   display: flex;
   justify-content: space-between;
 }
@@ -54,13 +73,13 @@
 /* -------- RECENTLY PLAYED -------- */
 
 .recently-played {
-  border: 1px solid blue;
+  border: 1px dotted yellow;
   display: flex;
   flex-direction: column;
 }
 
 .recently-played__header {
-  border: 1px solid blue;
+  border: 1px dotted yellow;
   display: flex;
   justify-content: space-between;
 }
@@ -72,13 +91,13 @@
 /* -------- POPULAR ARTISTS -------- */
 
 .popular-artists {
-  border: 1px solid blue;
+  border: 1px dotted yellow;
   display: flex;
   flex-direction: column;
 }
 
 .popular-artists__header {
-  border: 1px solid blue;
+  border: 1px dotted yellow;
   display: flex;
   justify-content: space-between;
 }
@@ -90,13 +109,13 @@
 /* -------- YOUR PLAYLISTS -------- */
 
 .your-playlists {
-  border: 1px solid blue;
+  border: 1px dotted yellow;
   display: flex;
   flex-direction: column;
 }
 
 .your-playlists__header {
-  border: 1px solid blue;
+  border: 1px dotted yellow;
   display: flex;
   justify-content: space-between;
 }
@@ -109,15 +128,26 @@
 
 .player {
   display: flex;
+  justify-content: space-around;
+  width: 100vw;
+  border: 2px solid var(--color-border);
+  border-radius: 20px;
+  margin: 0.5rem;
 }
 
 .player__track-info {
   display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 30vw;
 }
 
 .player__controls {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 40vw;
 }
 
 .player__main-controls {
@@ -130,4 +160,7 @@
 
 .player__volume {
   display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 30vw;
 }
