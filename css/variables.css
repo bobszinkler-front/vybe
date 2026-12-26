@@ -1,28 +1,28 @@
-/* Színek, betűméretek, térközök */
+/* -------- COLORS -------- */
 
-/* COLORS */
-:root{
-  /* Primary */
+:root {
+  /* -------- PRIMARY -------- */
   --color-primary: #A855F7;
   --color-primary-light: #C084FC;
   --color-primary-dark: #9333EA;
 
-  /* Text */
+  /* -------- TEXT -------- */
   --color-text-primary: #FFFFFF;
   --color-text-secondary: #A1A1B5;
 
-  /* Background */
+  /* -------- BACKGROUND -------- */
   --color-background: #0D111E;
   --color-surface: #111322;
   --color-surface-elevated: #192135;
 
-  /* Text */
-  --color-text-primary: #FFFFFF;
-  --color-text-secondary: #A1A1B5;
-
-  /* Border */
+  /* -------- BORDER -------- */
   --color-border: #343A50;
 
-  /* Gradient */
+  /* -------- GRADIENT -------- */
   --gradient-primary: linear-gradient(110deg, #9333EA, #C084FC);
 }
+
+img {
+		width: 10%;
+		height: auto;
+	}

@@ -1,15 +1,26 @@
-/* Albumkártyák, zeneszámlista, előadók, playlistek */
+/* -------- COMPONENTS -------- */
+
+/* -------- SIDEBAR -------- */
 
 .sidebar {
   display: flex;
   flex-direction: column;
+  width: 15vw;
+  height: auto;
 }
+
+.sidebar__logo img {
+		width: 100%;
+	}
 
 .main {
  border: 2px solid grey;
+ display: flex;
+ width: 85vw;
+ height: auto;
 }
 
-/* in MAIN */
+/* -------- in MAIN -------- */
 
 .header {
   border: 1px solid red;
@@ -22,7 +33,7 @@
   flex-direction: column;
 }
 
-/* FEATURED ALBUMS */
+/* -------- FEATURED ALBUMS -------- */
 
 .featured-albums {
   border: 1px solid blue;
@@ -40,7 +51,7 @@
   display: flex;
 }
 
-/* RECENTLY PLAYED */
+/* -------- RECENTLY PLAYED -------- */
 
 .recently-played {
   border: 1px solid blue;
@@ -58,7 +69,7 @@
   display: flex;
 }
 
-/* POPULAR ARTISTS */
+/* -------- POPULAR ARTISTS -------- */
 
 .popular-artists {
   border: 1px solid blue;
@@ -76,7 +87,7 @@
   display: flex;
 }
 
-/* YOUR PLAYLISTS */
+/* -------- YOUR PLAYLISTS -------- */
 
 .your-playlists {
   border: 1px solid blue;
@@ -91,5 +102,32 @@
 }
 
 .your-playlists__grid {
+  display: flex;
+}
+
+/* -------- MUSIC PLAYER -------- */
+
+.player {
+  display: flex;
+}
+
+.player__track-info {
+  display: flex;
+}
+
+.player__controls {
+  display: flex;
+  flex-direction: column;
+}
+
+.player__main-controls {
+  display: flex;
+}
+
+.player__progress {
+  display: flex;
+}
+
+.player__volume {
   display: flex;
 }

@@ -11,7 +11,10 @@
   <div class="app-container">
     <div class="upside">
       <!-- Sidebar -->
-      <aside class="sidebar"> <!-- késöb ide kerül: logo, fö navigacio, zenei könyvtar, sajat lejatszasi listak -->
+      <aside class="sidebar">
+        <div class="sidebar__logo">
+          <img src="./assets/icons/icon-v2-w-title.png" alt="VYBE logo image">
+        </div>
         <nav class="sidebar__nav" aria-label="Fő navigáció">
           <ul class="sidebar__list">
             <li class="sidebar__item"><a href="#home" class="sidebar__link">Home</a></li>
@@ -161,7 +164,6 @@
         </div>
       </main>
     </div>
-
     <div class="downside">
       <!-- Music Player -->
       <section class="player">
@@ -176,16 +178,19 @@
 
         <!-- Playback Controls -->
         <div class="player__controls">
-          <button class="player__button" type="button" aria-label="Previous track">Previous</button>
-          <button class="player__button" type="button" aria-label="Play">Play</button>
-          <button class="player__button" type="button" aria-label="Next track">Next</button>
-        </div>
+          <!-- Playback Main Controls -->
+          <div class="player__main-controls">
+            <button class="player__button" type="button" aria-label="Previous track">Previous</button>
+            <button class="player__button" type="button" aria-label="Play">Play</button>
+            <button class="player__button" type="button" aria-label="Next track">Next</button>
+          </div>
 
-        <!-- Progress -->
-        <div class="player__progress">
-          <time class="player__current-time" datetime="PT0S">0:00</time>
-          <input class="player__progress-bar" type="range" min="0" max="100" value="0" aria-label="Playback progress">
-          <time class="player__duration" datetime="PT3M48S">3:48</time>
+          <!-- Progress -->
+          <div class="player__progress">
+            <time class="player__current-time" datetime="PT0S">0:00</time>
+            <input class="player__progress-bar" type="range" min="0" max="100" value="0" aria-label="Playback progress">
+            <time class="player__duration" datetime="PT3M48S">3:48</time>
+          </div>
         </div>
 
         <!-- Volume -->
