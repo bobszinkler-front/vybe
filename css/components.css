@@ -52,3 +52,10 @@
 .time-b {
 
 }
+
+/* TRACK CONTROLS */
+
+.track__controls {
+  display: flex;
+  justify-content: space-between;
+}
