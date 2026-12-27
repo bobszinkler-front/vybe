@@ -1,4 +1,10 @@
-/* -------- COMPONENTS -------- */
+/* -------- PLAYER -------- */
+
+.player {
+  display: flex;
+  flex-direction: column;
+  width: 40vw;
+}
 
 /* TRACK COVER */
 .track__cover {
@@ -18,15 +24,15 @@
 /* TRACK DETAILS */
 
 .track__details {
-
+  
 }
 
 .track__title {
-
+  color: blue;
 }
 
 .track__artist {
-
+  color: green;
 }
 
 /* TRACK PROGRESSBAR */
@@ -65,4 +71,16 @@
 .track__volume {
   display: flex;
   justify-content: space-between;
+}
+
+.track__volume__mute {
+
+}
+
+.track__volume__range {
+
+}
+
+.track__volume__value {
+  
 }
