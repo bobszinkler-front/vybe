@@ -1,1 +1,30 @@
 /* -------- COMPONENTS -------- */
+
+/* TRACK COVER */
+.track__cover {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  height: 40vh;
+}
+
+.track__cover__img {
+  width: auto;
+  height: 80%;
+  object-fit: cover;
+}
+
+/* TRACK DETAILS */
+
+.track__details {
+
+}
+
+.track__title {
+
+}
+
+.track__artist {
+
+}
