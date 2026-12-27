@@ -28,3 +28,27 @@
 .track__artist {
 
 }
+
+/* TRACK PROGRESSBAR */
+
+.track__progressbar {
+  display: flex;
+  flex-direction: column;
+}
+
+.track__progressbar__input {
+
+}
+
+.track__progressbar__time {
+  display: flex;
+  justify-content: space-between;
+}
+
+.time-a {
+
+}
+
+.time-b {
+
+}
