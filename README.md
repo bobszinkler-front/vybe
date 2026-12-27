@@ -1,329 +1,96 @@
 # VYBE
 
-Saját fejlesztésű, _webes zenelejátszó_ alkalmazás.
-
-**A projekt kezdetben lokálisan, böngészőben futó alkalmazás lesz. Később teljes értékű webalkalmazássá fejleszthető.**
-
-A fejlesztés egyben tanulási projekt is:
-
-- **HTML, CSS, JavaScript** alapoktól
-- **TypeScript, React, Next.js** és backend technolókiákig
-
-
-
----
-
-
-
-### 1. Projekt célja
-
-Egy modern, _reszponzív zenelejátszó_ létrehozása, amely a fejlesztés során fokozatosan _új funkciókkal és technológiákkal_ bővül.
-
-
-
-Zenelejátszó, amely képes:
-
-- Helyi zenefájlok lejátszása
-- Zeneszámok és albumok kezelése
-- Saját lejátszási listák létrehozása
-- Kedvenc zeneszámok mentése
-- Zene keresése és szűrése
-- Lejátszási előzmények kezelése
-- Hangbeállítások módosítása
-- Később: felhasználói fiókok és online zenei könyvtár kezelése
-
-
-
----
-
-
-
-### 2. Tervezett funkciók
-
-2.1 - *Alapvető zenelejátszás*
-
-- Play / Pause
-- Next / Previous
-- Volume control
-- Mute
-- Lejátszási pozíció módosítás
-- Aktuális és teljes lejátszási idő megjelenítése
-- Shuffle mod
-- Repeat mod
-- Automatikus továbblépés a következő számra
-
-2.2 - *Zenei könyvtár*
-
-2.3 - *Lejátszási listák*
-
-2.4 - *Kedvencek és személyes könyvtár*
-
-2.5 - *Haladó funkciók*
-
-
-
----
-
-
-
-### 3. Zenei források
-
-Első verzió: **Local Music**
-
-- A projekt saját *music/* mappájába helyezett MP3 hangfájlok
-
-Későbbi verzió: **Felhasználói fájlok**
-
-- Saját zenefile-ok kiválasztása
-- Metaadatok feldolgozása
-- Albumképek kezelése
-
-Távlati verzió: **Online zenei könyvtár**
-
-- Saját szerveren tárolt zenék
-- Online zenei adatbázis
-- Felhasználói könyvtárak
-- Szerveroldali filekezelés
-
-
-
----
-
-
-
-### 4. Felhasználói felület
-
-**Tervezett főbb felületek:**
-
-Felület:		Funkció:
-
-*Sidebar*		Navigáció
-
-*Home*		Kezdőlap
-
-*Library*		Zenei kényvtár
-
-*Albums*		Albumok
-
-*Artists*		Előadók
-
-*Playlists*		Lejátszási listák
-
-*Favorites*		Kedvencek
-
-*Search*		Keresés
-
-*Player*		Lejátszóvezérlő
-
-*Settings*		Beállítások
-
-
-
-**Lejátszó vezérlősáv**
-
-A felület alsó részén elhelyezkedő állandó vezérlősáv tartalmazza:
-
-- Aktuális zene albumborítója
-- Zeneszám címe
-- Előadó neve
-- Play / Pause gomb
-- Előző és következő szám gombját
-- Progress bart
-- Hangerőszabályzót
-- Shuffle és Repeat vezérlőket
-
-
-
-### 5. Technológiai stack
-
-**A projekt technológiai fejlesztése fokozatosan történik!**
-
-
-
-HTML - Szemantikus struktúra
-
-CSS - Design, layout, reszponzivitás
-
-JS - Alkalmazáslogika
-
-TS - Típusbiztos fejlesztés
-
-React - Komponensalapú frontend
-
-Next.js - Opcionális alkalmazáskeretrendszer
-
-Node.js - Backend
-
-PostgreSQL - Adatbázis
-
-
-
-**További technológiák:**
-
-- Git – verziókezelés
-- GitHub – projekt tárolása és követése
-- VSCode – fejlesztőkörnyezet
-- Web Audio API – hangfeldolgozás és equalizer
-- LocalStorage – helyi adatok mentése
-- IndexedDB – későbbi összetettebb helyi adattárolás
-
-
-
----
-
-
-
-### 6. Fejlesztési mérföldkövek
-
-### PHASE 1 - HTML & CSS
-
-- Projektstruktúra kialakítása
-
-- HTML alapstruktúra
-
-- Sidebar
-
-- Fő tartalmi terület
-
-- Zeneszámok listázása
-
-- Alsó lejátszósáv
-
-- CSS változók
-
-- Flexbox és Grid
-
-- Reszponzív kialakítás
-
-- Sötét téma
-
-**Eredmény:** *teljes statikus felhasználói felület*
-
-
-
-### PHASE 2 - JavaScript Fundamentals
-
-- DOM manipuláció
-
-- Event Listenerek
-
-- Függvények
-
-- Array és Object kezelés
-
-- ES6+
-
-- HTMLAudioElement
-
-- Play / Pause
-
-- Next / Previous
-
-- Hangerőszabályzás
-
-- Progress bar
-
-- Shuffle / Repeat
-
-**Eredmény:** *működő zenelejátszó*
-
-
-
-### PHASE 03 – Advanced JavaScript
-
-- ES Modules.
-- Import / Export.
-- Async / Await.
-- Promise.
-- JSON.
-- LocalStorage.
-- Dinamikus renderelés.
-- Event Delegation.
-- Keresés és szűrés.
-- Kedvencek.
-- Playlist kezelés.
-- Hibakezelés.
-
-**Eredmény:** *funkcionálisan összetettebb alkalmazás*
-
-
-
-### PHASE 04 – TypeScript
-
-- TypeScript konfiguráció.
-- Alaptípusok.
-- Interface és Type.
-- Function típusok.
-- Union Types.
-- Generics.
-- DOM típusozás.
-- Audio API típusozás.
-- JavaScript-modulok fokozatos átírása.
-
-**Eredmény:** *TypeScript-alapú alkalmazás*
-
-
-
-### PHASE 05 – React
-
-- React alapok.
-- JSX / TSX.
-- Komponensek.
-- Props.
-- useState.
-- useEffect.
-- useRef.
-- Custom Hooks.
-- Context API.
-- Központi lejátszóállapot.
-- Komponensalapú architektúra.
-
-**Eredmény:** *React + TypeScript zenelejátszó*
-
-
-
-### PHASE 06 – Advanced Frontend
-
-- Web Audio API.
-- Equalizer.
-- Audio Visualizer.
-- Billentyűparancsok.
-- Drag & Drop.
-- Animációk.
-- PWA.
-- Offline működés.
-
-**Eredmény:** *haladó frontend alkalmazás*
-
-
-
-### PHASE 07 – Next.js (opcionális)
-
-- Next.js alapok.
-- App Router.
-- Layout és Page.
-- Server és Client Components.
-- API végpontok.
-- Környezeti változók.
-- Szerveroldali adatkezelés.
-
-
-
----
-
-
-
-### 7. Fejlesztési alapelvek
-
-1. Minden technológiát a megfelelő sorrendben tanulunk.
-2. Az új ismereteket azonnal beépítjük a projektbe.
-3. Nem használunk olyan megoldásokat, amelyeket még nem értünk.
-4. A kód legyen átlátható, moduláris és újrafelhasználható.
-5. A korábbi mérföldkövek működőképesek maradjanak.
-6. Minden jelentős fejlesztést Git commitban rögzítünk.
-7. A dokumentációt folyamatosan frissítjük.
-8. A JavaScript-verziót úgy építjük fel, hogy később TypeScriptre és Reactre lehessen migrálni.
-
-
-
-**Javaslat:** ezt tekintsük a projekt alapdokumentumának. Következőként készítsük el külön a `ROADMAP.md` fájlt, amelyben már a konkrét fejlesztési feladatokat, azok sorrendjét és teljesítési feltételeit követjük.
+**VYBE** egy személyes, lokális zenelejátszó, amelyben a saját
+zenefájljaimat gyűjthetem és hallgathatom.
+
+A projekt célja egy egyszerű, jól használható zenelejátszó elkészítése,
+miközben fokozatosan megtanulom a webfejlesztéshez szükséges
+technológiákat.
+
+## 1. Projekt célja
+
+Egy olyan saját zenelejátszó létrehozása, amelyben én választom ki a
+számítógépemen található zenefájlokat, majd egy közös könyvtárból
+lejátszhatom őket.
+
+**Első cél:** működő lokális zenelejátszó néhány alapfunkcióval. Nem cél
+egy Spotify-szerű, összetett platform létrehozása.
+
+## 2. VYBE 1.0 -- Alapfunkciók
+
+-   Zenefájlok kézi kiválasztása és hozzáadása.
+-   A hozzáadott zeneszámok megjelenítése egyszerű listában.
+-   Aktuális zeneszám címe, előadója és borítóképe, ha rendelkezésre
+    áll.
+-   Play / Pause.
+-   Előző / Következő szám.
+-   Lejátszási pozíció megjelenítése és módosítása.
+-   Aktuális és teljes lejátszási idő.
+-   Hangerőszabályzás.
+
+A támogatott hangformátumok a böngésző lejátszási képességeitől
+függenek.
+
+## 3. Későbbi lehetőségek
+
+Ezek nem részei az első verziónak. Csak az alaplejátszó stabil működése
+után kerülnek elő:
+
+-   A zenekönyvtár megőrzése újraindítás után.
+-   Kedvencek és saját playlistek.
+-   Keresés és rendezés.
+-   Shuffle és Repeat.
+-   Metaadatok és albumborítók kezelése.
+-   Billentyűparancsok.
+-   Távlati lehetőségként online könyvtár vagy eszközök közötti
+    szinkronizálás.
+
+## 4. Működési elv
+
+Az első verzió böngészőben futó alkalmazás lesz.
+
+1.  A felhasználó az **Add Music** gombbal kiválaszt egy vagy több
+    zenefájlt a számítógépéről.
+2.  A kiválasztott fájlok bekerülnek az aktuális munkamenet zenei
+    listájába.
+3.  A felhasználó kiválaszt egy számot, és elindítja a lejátszást.
+
+A böngésző fájlhozzáférési korlátai miatt a kiválasztott fájlok tartós
+elérését külön kell megoldani. Ennek egyik későbbi lehetősége az
+IndexedDB.
+
+## 5. Technológiai terv
+
+  Technológia   Szerepe
+  ------------- ----------------------------------------------------
+  HTML          A lejátszó szerkezete
+  CSS           Egyszerű, letisztult felület
+  JavaScript    Fájlkezelés, lejátszás és alkalmazáslogika
+  TypeScript    A JavaScript későbbi típusbiztos továbbfejlesztése
+  React         Későbbi komponensalapú újraépítés, ha indokolt
+  Next.js       Opcionális, csak ha a projekt később igényli
+
+A kezdeti verzióhoz nincs szükség backendre vagy adatbázisra.
+
+## 6. Fejlesztési alapelvek
+
+1.  Először a szükséges minimumot készítem el.
+2.  Egyszerre csak egy kis feladaton dolgozom.
+3.  A kódot magam írom meg; segítséget magyarázathoz, ellenőrzéshez és
+    hibakereséshez használok.
+4.  Nem építek be olyan technológiát, amelynek az alapjait még nem
+    értem.
+5.  A JavaScript tanulása fontosabb, mint a korai vizuális finomítás.
+6.  A felület maradjon egyszerű és könnyen karbantartható.
+7.  A nagyobb mérföldkövek végén ellenőrzöm a működést és Git commitot
+    készítek.
+8.  A dokumentáció mindig a projekt tényleges állapotát tükrözze.
+
+## 7. VYBE 1.0 -- Készültségi feltételek
+
+-   Zenefájlokat tudok kiválasztani a számítógépemről.
+-   A kiválasztott számok megjelennek a listában.
+-   Bármelyik szám elindítható.
+-   Működik a Play / Pause, Previous és Next.
+-   Működik a hangerő és a lejátszási pozíció módosítása.
+-   A lejátszó helyesen kezeli a szám végét és az alapvető hibákat.

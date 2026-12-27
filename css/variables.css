@@ -21,8 +21,3 @@
   /* -------- GRADIENT -------- */
   --gradient-primary: linear-gradient(110deg, #9333EA, #C084FC);
 }
-
-img {
-		width: 10%;
-		height: auto;
-	}
