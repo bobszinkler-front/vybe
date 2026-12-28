@@ -26,11 +26,11 @@
 }
 
 .track__title {
-  color: blue;
+  color: white;
 }
 
 .track__artist {
-  color: green;
+  color: lightgray;
 }
 
 /* -------- TRACK PROGRESSBAR -------- */

@@ -4,8 +4,3 @@
   display: flex;
   flex-direction: column;
 }
-
-.blackout {
-  background-color: darkblue;
-  color: mintcream;
-}

@@ -20,4 +20,14 @@
 
   /* -------- GRADIENT -------- */
   --gradient-primary: linear-gradient(110deg, #9333EA, #C084FC);
+  --gradient-secondary: linear-gradient(110deg, #0D111E, #192135);
+}
+
+.outline {
+    outline: 1px dotted yellow;
+}
+
+.blackout {
+  background: var(--gradient-secondary);
+  color: white;
 }
