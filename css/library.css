@@ -2,7 +2,7 @@
 .library {
   display: flex;
   flex-direction: column;
-  width: 60vw;
+  width: 100vw;
 }
 
 /* -------- LIBRARY HEADER -------- */

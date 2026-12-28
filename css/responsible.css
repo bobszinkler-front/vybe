@@ -1,0 +1,14 @@
+/* -------- RESPONSIBLE -------- */
+@media (min-width: 768px) {
+  .app-container {
+    flex-direction: row;
+  }
+
+  .player {
+    width: 40vw;
+  }
+
+  .library {
+    width: 60vw;
+  }
+}

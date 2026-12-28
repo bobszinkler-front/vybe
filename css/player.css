@@ -2,7 +2,7 @@
 .player {
   display: flex;
   flex-direction: column;
-  width: 40vw;
+  width: 100vw;
 }
 
 /* -------- TRACK COVER -------- */
