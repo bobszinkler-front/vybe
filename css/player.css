@@ -1,12 +1,11 @@
 /* -------- PLAYER -------- */
-
 .player {
   display: flex;
   flex-direction: column;
   width: 40vw;
 }
 
-/* TRACK COVER */
+/* -------- TRACK COVER -------- */
 .track__cover {
   display: flex;
   justify-content: center;
@@ -21,8 +20,7 @@
   object-fit: cover;
 }
 
-/* TRACK DETAILS */
-
+/* -------- TRACK DETAILS -------- */
 .track__details {
   
 }
@@ -35,8 +33,7 @@
   color: green;
 }
 
-/* TRACK PROGRESSBAR */
-
+/* -------- TRACK PROGRESSBAR -------- */
 .track__progressbar {
   display: flex;
   flex-direction: column;
@@ -59,15 +56,13 @@
 
 }
 
-/* TRACK CONTROLS */
-
+/* -------- TRACK CONTROLS -------- */
 .track__controls {
   display: flex;
   justify-content: space-between;
 }
 
-/* TRACK VOLUME */
-
+/* -------- TRACK VOLUME -------- */
 .track__volume {
   display: flex;
   justify-content: space-between;
@@ -82,5 +77,5 @@
 }
 
 .track__volume__value {
-  
+
 }

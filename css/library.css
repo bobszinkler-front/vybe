@@ -1,0 +1,72 @@
+/* -------- LIBRARY -------- */
+.library {
+  display: flex;
+  flex-direction: column;
+  width: 60vw;
+}
+
+/* -------- LIBRARY HEADER -------- */
+.library-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* -------- LIBRARY SUM TIME -------- */
+.library-sumtime {
+  display: flex;
+}
+
+.sumtime__alltrack {
+
+}
+
+.sumtime__alltime {
+
+}
+
+/* -------- LIBRARY ITEMS -------- */
+.library-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* -------- LIBRARY ITEM -------- */
+.library-item {
+  display: flex;
+  justify-content: space-between;
+  height: 4rem;
+  margin-bottom: 1rem;
+}
+
+.layout-left {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btn-play {
+  margin-right: 1rem;
+}
+
+.library-item__img {
+  margin-right: 1rem;
+}
+
+.library-item__info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.track-title {
+
+}
+
+.track-artist {
+
+}
+
+.layout-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}

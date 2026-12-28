@@ -3,3 +3,8 @@
 .app-container {
   display: flex;
 }
+
+.blackout {
+  background-color: darkblue;
+  color: mintcream;
+}
