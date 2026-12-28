@@ -40,7 +40,7 @@
 }
 
 .track__progressbar__input {
-
+  
 }
 
 .track__progressbar__time {
@@ -73,7 +73,8 @@
 }
 
 .track__volume__range {
-
+  --progress: 80%;
+  width: 50%;
 }
 
 .track__volume__value {

@@ -2,7 +2,7 @@
 
 :root {
   /* -------- PRIMARY -------- */
-  --color-primary: #A855F7;
+  --color-primary: #D946EF;
   --color-primary-light: #C084FC;
   --color-primary-dark: #9333EA;
 
@@ -30,4 +30,26 @@
 .blackout {
   background: var(--gradient-secondary);
   color: white;
+}
+
+.range-input {
+    appearance: none;
+    width: 100%;
+    height: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+
+    background: linear-gradient(
+        to right,
+        var(--color-primary) var(--progress, 35%),
+        var(--color-text-secondary) var(--progress, 35%)
+    );
+}
+
+.range-input::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: white;
 }
