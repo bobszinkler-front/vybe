@@ -9,7 +9,7 @@
 </head>
 <body>
   <div class="app-container  blackout">
-    <section class="player  outline">
+    <section class="player">
       <!-- LOGO -->
       <div class="logo__cont">
         <h2></h2>
@@ -17,18 +17,18 @@
       </div>
 
       <!-- TRACK COVER -->
-      <div class="track__cover  outline">
+      <div class="track__cover">
         <img class="track__cover__img" src="./assets/covers/test-cover.jpg" alt="test cover">
       </div>
 
       <!-- TRACK DETAILS -->
-      <div class="track__details  outline">
-        <h3 class="track__title">track title</h3>
+      <div class="track__details">
+        <h2 class="track__title">track title</h2>
         <p class="track__artist">track artist</p>
       </div>
 
       <!-- TRACK PROGRESSBAR -->
-      <div class="track__progressbar  outline">
+      <div class="track__progressbar">
         <input class="track__progressbar__input  range-input" type="range" min="0" max="100" value="35">
         <div class="track__progressbar__time">
           <span class="time-a">time1</span>
@@ -37,26 +37,28 @@
       </div>
 
       <!-- TRACK CONTROLS -->
-      <div class="track__controls  outline">
+      <div class="track__controls">
         <button class="btn-shuffle">shuffle</button>
         <button class="btn-previous">previous</button>
-        <button class="btn-play">play</button>
+        <button class="btn-play">
+          <svg xmlns="http://www.w3.org/2000/svg" width="2rem" height="2rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"> <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg>
+        </button>
+        </button>
         <button class="btn-next">next</button>
         <button class="btn-repeat">repeat</button>
       </div>
 
       <!-- TRACK VOLUME -->
-      <div class="track__volume  outline">
+      <div class="track__volume">
         <button class="track__volume__mute">mute</button>
         <input class="track__volume__range  range-input" type="range" min="0" max="100" value="80">
         <span class="track__volume__value">80%</span>
       </div>
 
       <!-- TRACK LIST -->
-      <div class="track__list  outline">
+      <div class="track__list">
         <button class="track__list__icon">tracklist icon</button>
       </div>
-
     </section>
 
     <section class="library  outline">
