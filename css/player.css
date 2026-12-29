@@ -39,10 +39,12 @@
 
 .track__title {
   color: white;
+  font-family: "roboto";
 }
 
 .track__artist {
   color: lightgray;
+  font-family: "roboto";
 }
 
 /* -------- TRACK PROGRESSBAR -------- */
@@ -60,14 +62,15 @@
 .track__progressbar__time {
   display: flex;
   justify-content: space-between;
+  margin-top: 1rem;
 }
 
 .time-a {
-
+  font-family: "roboto";
 }
 
 .time-b {
-
+  font-family: "roboto";
 }
 
 /* -------- TRACK CONTROLS -------- */
@@ -86,7 +89,6 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: transparent;
   border: none;
   color: var(--color-text-primary);
@@ -99,7 +101,6 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: transparent;
   border: none;
   color: var(--color-text-primary);
@@ -121,22 +122,20 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   color: white;
   cursor: pointer;
 }
 
 .btn-next {
-    width: 3.5rem;
-    height: 3.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    background: transparent;
-    border: none;
-    color: var(--color-text-primary);
-    cursor: pointer;
+  width: 3.5rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
 }
 
 .btn-repeat {
@@ -145,7 +144,6 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: transparent;
   border: none;
   color: var(--color-text-primary);
@@ -161,12 +159,9 @@
 }
 
 .btn-mute {
-  width: 3.5rem;
-  height: 3.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: transparent;
   border: none;
   color: var(--color-text-primary);
@@ -179,7 +174,9 @@
 }
 
 .track__volume__value {
-
+  width: 2.5rem;
+  text-align: end;
+  font-family: "roboto";
 }
 
 /* -------- TRACK LIST -------- */
