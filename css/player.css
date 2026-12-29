@@ -4,7 +4,7 @@
   flex-direction: column;
   width: 100vw;
   height: 100vh;
-  padding: 1rem;
+  padding: 0 1.6rem;
 }
 
 /* -------- LOGO -------- */
@@ -50,7 +50,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  height: 8vh;
+  height: 10vh;
 }
 
 .track__progressbar__input {
@@ -75,7 +75,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 15vh;
+  height: 16vh;
 }
 
 /* -------- TRACK VOLUME -------- */
@@ -83,7 +83,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 8vh;
+  height: 10vh;
 }
 
 .track__volume__mute {
@@ -97,4 +97,12 @@
 
 .track__volume__value {
 
+}
+
+/* -------- TRACK LIST -------- */
+.track__list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 6vh;
 }
