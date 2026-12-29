@@ -186,3 +186,15 @@
   align-items: center;
   height: 6vh;
 }
+
+.track__list__icon {
+  width: 20rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
