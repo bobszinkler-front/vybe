@@ -24,8 +24,7 @@
 }
 
 .track__cover__img {
-  width: auto;
-  /* height: 80%; */
+  max-width: 90%;
   object-fit: cover;
 }
 
