@@ -78,24 +78,78 @@
   height: 16vh;
 }
 
+/* BUTTONS */
+
+.btn-shuffle {
+  width: 3.5rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.btn-previous {
+  width: 3.5rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
 .btn-play {
-    width: 5.625rem;
-    height: 5.625rem;
-    border: 0.125rem solid var(--color-primary-light);
-    border-radius: 50%;
+  width: 5.625rem;
+  height: 5.625rem;
+  border: 0.125rem solid var(--color-primary-light);
+  border-radius: 50%;
 
-    background: linear-gradient(
-        135deg,
-        var(--color-primary),
-        var(--color-primary-dark)
-    );
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-primary-dark)
+  );
 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  cursor: pointer;
+}
+
+.btn-next {
+    width: 3.5rem;
+    height: 3.5rem;
     display: flex;
     align-items: center;
     justify-content: center;
 
-    color: white;
+    background: transparent;
+    border: none;
+    color: var(--color-text-primary);
     cursor: pointer;
+}
+
+.btn-repeat {
+  width: 3.5rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
 }
 
 /* -------- TRACK VOLUME -------- */
@@ -106,13 +160,22 @@
   height: 10vh;
 }
 
-.track__volume__mute {
+.btn-mute {
+  width: 3.5rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
+  background: transparent;
+  border: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
 }
 
 .track__volume__range {
   --progress: 80%;
-  width: 50%;
+  width: 60%;
 }
 
 .track__volume__value {
