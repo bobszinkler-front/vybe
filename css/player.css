@@ -11,7 +11,7 @@
 .logo__cont {
   display: flex;
   justify-content: center;
-  height: 8vh;
+  height: 6vh;
 }
 
 /* -------- TRACK COVER -------- */
@@ -91,7 +91,7 @@
   justify-content: center;
   background: transparent;
   border: none;
-  color: var(--color-text-secondary);
+  color: var(--color-text-primary);
   cursor: pointer;
 }
 
@@ -146,7 +146,7 @@
   justify-content: center;
   background: transparent;
   border: none;
-  color: var(--color-text-secondary);
+  color: var(--color-text-primary);
   cursor: pointer;
 }
 
@@ -155,7 +155,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 10vh;
+  height: 12vh;
 }
 
 .btn-mute {
