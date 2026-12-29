@@ -1,5 +1,12 @@
+@font-face {
+  font-family: "VYBE";
+  src: url("../assets/fonts/Roboto-VariableFont.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
 .outline {
-    outline: 1px dotted gray;
+  outline: 1px dotted gray;
 }
 
 .blackout {
@@ -14,23 +21,21 @@
 /* -------- RANGE-INPUTS -------- */
 
 .range-input {
-    appearance: none;
-    width: 100%;
-    height: 8px;
-    border-radius: 10px;
-    cursor: pointer;
-
-    background: linear-gradient(
-        to right,
-        var(--color-primary) var(--progress, 35%),
-        var(--color-text-secondary) var(--progress, 35%)
-    );
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(to right,
+    var(--color-primary) var(--progress, 35%),
+    var(--color-text-secondary) var(--progress, 35%)
+  );
 }
 
 .range-input::-webkit-slider-thumb {
-    appearance: none;
-    width: 16px;
-    height: 16px;
-    border-radius: 50%;
-    background: white;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
 }

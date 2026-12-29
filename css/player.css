@@ -39,12 +39,12 @@
 
 .track__title {
   color: white;
-  font-family: "roboto";
+  font-family: "VYBE";
 }
 
 .track__artist {
   color: lightgray;
-  font-family: "roboto";
+  font-family: "VYBE";
 }
 
 /* -------- TRACK PROGRESSBAR -------- */
@@ -66,11 +66,11 @@
 }
 
 .time-a {
-  font-family: "roboto";
+  font-family: "VYBE";
 }
 
 .time-b {
-  font-family: "roboto";
+  font-family: "VYBE";
 }
 
 /* -------- TRACK CONTROLS -------- */
@@ -176,7 +176,7 @@
 .track__volume__value {
   width: 2.5rem;
   text-align: end;
-  font-family: "roboto";
+  font-family: "VYBE";
 }
 
 /* -------- TRACK LIST -------- */
